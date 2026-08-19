@@ -61,6 +61,6 @@ jupyter notebook notebooks/
 
 ---
 
-⭐ **Star if you find this useful!**
+⭐ **Star if you find this useful!**  
 
  
